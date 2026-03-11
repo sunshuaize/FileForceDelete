@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00D9FF"/>
+      <stop offset="100%" style="stop-color:#0066FF"/>
+    </linearGradient>
+    <linearGradient id="fileGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1A1A2E"/>
+      <stop offset="100%" style="stop-color:#131328"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background Circle -->
+  <circle cx="128" cy="128" r="120" fill="url(#bgGrad)"/>
+  
+  <!-- File Shape -->
+  <path d="M70 60 L150 60 L180 90 L180 196 L70 196 Z" fill="url(#fileGrad)" stroke="#3D3D5C" stroke-width="2"/>
+  
+  <!-- File Fold -->
+  <path d="M150 60 L150 90 L180 90" fill="none" stroke="#3D3D5C" stroke-width="2"/>
+  
+  <!-- Delete X Mark -->
+  <line x1="100" y1="110" x2="150" y2="160" stroke="#FF5555" stroke-width="12" stroke-linecap="round"/>
+  <line x1="150" y1="110" x2="100" y2="160" stroke="#FF5555" stroke-width="12" stroke-linecap="round"/>
+  
+  <!-- Lightning Bolt -->
+  <path d="M125 170 L145 170 L115 200 L130 185 L105 185 L135 155 L125 170 Z" fill="#00D9FF" opacity="0.9"/>
+</svg>
